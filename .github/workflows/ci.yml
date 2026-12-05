@@ -23,4 +23,5 @@ jobs:
     - name: Check the config file is valid
       run: python -c "import yaml, pathlib; yaml.safe_load(pathlib.Path('config.yaml').read_text())"
     - name: Check the model can be imported
-      run: python -c "import orders; print(orders.minutes_per_km(30, 10))
+      run: |
+        python -c 'import orders; print(orders.minutes_per_km(30, 10))'
